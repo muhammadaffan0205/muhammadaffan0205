@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🔭 I’m currently working on Python-based desktop financial management tools and network security applications   <br>👯 I’m looking to collaborate on Open-source Python/Java development, machine learning security pipelines, and backend system architecture   <br>🤝 I’m looking for help with Advanced model optimization and distributed database scaling strategies   <br>🌱 I’m currently learning Advanced Software Architecture paradigms, system design patterns, and deep learning model deployment   <br>💬 Ask me about C++, Python, Java, Data Structures & Algorithms, and backend system development   <br>⚡ Fun fact I love blending lower-level system understanding (like assembly and custom stack data structures) with modern tools to build clean, modular applications 
 
 
